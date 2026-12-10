@@ -1,0 +1,76 @@
+{
+  "description": "V22 independent backward specialized PPO from V18 (research-only)",
+  "ppo": {
+    "num_timesteps": 16384000,
+    "num_evals": 5,
+    "num_envs": 64,
+    "num_eval_envs": 4,
+    "num_resets_per_eval": 0,
+    "episode_length": 1000,
+    "action_repeat": 1,
+    "unroll_length": 40,
+    "batch_size": 128,
+    "num_minibatches": 4,
+    "num_updates_per_batch": 3,
+    "discounting": 0.99,
+    "learning_rate": 3.2e-05,
+    "learning_rate_schedule": "ADAPTIVE_KL",
+    "learning_rate_schedule_min_lr": 4e-06,
+    "learning_rate_schedule_max_lr": 3.2e-05,
+    "desired_kl": 0.007,
+    "clipping_epsilon": 0.14,
+    "entropy_cost": 0.008,
+    "max_grad_norm": 1.0,
+    "reward_scaling": 1.0,
+    "normalize_observations": true,
+    "deterministic_eval": true,
+    "seed": 20261122,
+    "log_training_metrics": true,
+    "training_metrics_steps": 122880
+  },
+  "network": {
+    "policy_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "policy_obs_key": "state",
+    "value_obs_key": "privileged_state",
+    "distribution_type": "tanh_normal",
+    "noise_std_type": "scalar",
+    "init_noise_std": 1.0,
+    "state_dependent_std": false,
+    "mean_clip_scale": null,
+    "use_distributional_critic": false
+  },
+  "warm_start_checkpoint": "outputs/3050ti_v18_path_control/checkpoints/000012288000",
+  "simulator_harness_used_in_training": false,
+  "joint_action_contract_changed": false,
+  "instructor_evaluator_modified": false,
+  "evaluator_modified": false,
+  "experimental_objective": true,
+  "experimental_command_axis_probabilities": [
+    0.08,
+    0.68,
+    0.06,
+    0.06,
+    0.06,
+    0.06
+  ],
+  "experimental_reward_terms": "V21 stable gait with V22 backward specialist feedback and isolated command distribution",
+  "experimental_lift_targets_m": {
+    "forward": 0.011,
+    "backward": 0.013,
+    "lateral": 0.012,
+    "turn": 0.013
+  },
+  "source_best_policy": "V18 149/816 strict, 18 falls; V20 100/816 strict, 33 falls; V18 chosen as base",
+  "experimental_version": "V22_backward",
+  "candidate_selection": "V18 baseline vs every specialist checkpoint on geometry72+clock96, per-direction guarded selection, one merged ONNX, entire 816-case evaluation, full baseline fallback",
+  "model_integration": "Command-gated ONNX experts, NOT distillation or neural weight averaging"
+}

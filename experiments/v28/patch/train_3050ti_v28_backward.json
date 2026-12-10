@@ -1,0 +1,86 @@
+{
+  "description": "V28 backward straight-line specialist: heading / cross-track / side velocity",
+  "ppo": {
+    "num_timesteps": 12288000,
+    "num_evals": 5,
+    "num_envs": 64,
+    "num_eval_envs": 4,
+    "num_resets_per_eval": 0,
+    "episode_length": 1000,
+    "action_repeat": 1,
+    "unroll_length": 40,
+    "batch_size": 128,
+    "num_minibatches": 4,
+    "num_updates_per_batch": 3,
+    "discounting": 0.99,
+    "learning_rate": 8e-06,
+    "learning_rate_schedule": "ADAPTIVE_KL",
+    "learning_rate_schedule_min_lr": 1e-06,
+    "learning_rate_schedule_max_lr": 8e-06,
+    "desired_kl": 0.0034,
+    "clipping_epsilon": 0.09,
+    "entropy_cost": 0.0035,
+    "max_grad_norm": 1.0,
+    "reward_scaling": 1.0,
+    "normalize_observations": true,
+    "deterministic_eval": true,
+    "seed": 2026112802,
+    "log_training_metrics": true,
+    "training_metrics_steps": 102400
+  },
+  "network": {
+    "policy_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "policy_obs_key": "state",
+    "value_obs_key": "privileged_state",
+    "distribution_type": "tanh_normal",
+    "noise_std_type": "scalar",
+    "init_noise_std": 1.0,
+    "state_dependent_std": false,
+    "mean_clip_scale": null,
+    "use_distributional_critic": false
+  },
+  "warm_start_checkpoint": "outputs/3050ti_v27_history_robust/checkpoints/000009216000",
+  "simulator_harness_used_in_training": false,
+  "joint_action_contract_changed": false,
+  "instructor_evaluator_modified": false,
+  "evaluator_modified": false,
+  "experimental_objective": true,
+  "experimental_command_axis_probabilities": [
+    0.14,
+    0.6,
+    0.065,
+    0.065,
+    0.065,
+    0.065
+  ],
+  "experimental_reward_terms": "V28 heading-relative yaw error + lateral velocity + start-relative lateral offset + outward drift; preserves V27 gait and backward phase guard",
+  "experimental_lift_targets_m": {
+    "backward": 0.01,
+    "forward": 0.011,
+    "lateral": 0.012,
+    "turn": 0.013
+  },
+  "source_best_policy": "V22 selected 176/816, left expert preserved; pure-X skill gated only after safety checks",
+  "experimental_version": "V28_straight_line_backward",
+  "candidate_selection": "geometry72,clock96,pressure120,response48,history336 including phase20; unchanged final 816 guard",
+  "model_integration": "V22 base, conditional pure backward routing, no change in other directions",
+  "experimental_backward_height_ema_target_m": 0.027,
+  "experimental_backward_height_soft_cap_m": 0.038,
+  "stage": "single_backward",
+  "phase_start_augmentation_training_only": [
+    0,
+    20
+  ],
+  "phase_start_20_probability": 0.7,
+  "startup_observation_augmentation_training_only": true,
+  "history_augmented_steps": 16
+}

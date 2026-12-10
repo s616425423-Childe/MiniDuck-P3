@@ -1,0 +1,17 @@
+jax-cuda13-pjrt==0.9.2
+jax-cuda13-plugin==0.9.2
+nvidia-cublas==13.3.0.5
+nvidia-cuda-cccl==13.2.27
+nvidia-cuda-crt==13.2.51
+nvidia-cuda-cupti==13.2.23
+nvidia-cuda-nvcc==13.2.51
+nvidia-cuda-nvrtc==13.2.51
+nvidia-cuda-runtime==13.2.51
+nvidia-cudnn-cu13==9.20.0.48
+nvidia-cufft==12.2.0.37
+nvidia-cusolver==12.1.0.51
+nvidia-cusparse==12.7.9.17
+nvidia-nccl-cu13==2.29.7
+nvidia-nvjitlink==13.2.51
+nvidia-nvshmem-cu13==3.6.5
+nvidia-nvvm==13.2.51

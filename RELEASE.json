@@ -1,0 +1,15 @@
+{
+  "name": "miniducktraining_classroom",
+  "control_hz": 50,
+  "actor_observations": 75,
+  "critic_observations": 175,
+  "actions": 10,
+  "phase_period_steps": 40,
+  "default_scratch_samples": 131072000,
+  "full_from_random_weights_reproduction_validated": false,
+  "teacher_tested_policy_is_not_included": true,
+  "unattended_deployment_certified": false,
+  "includes_trained_policy": false,
+  "training_starts_from_random_weights": true,
+  "teacher_curriculum_was_not_from_random_weights": true
+}

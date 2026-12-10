@@ -1,0 +1,74 @@
+{
+  "description": "V18 12.288M: continuous command-relative cross-track and turn-radius control, symmetric height, preserve V17 strides",
+  "ppo": {
+    "num_timesteps": 12288000,
+    "num_evals": 4,
+    "num_envs": 64,
+    "num_eval_envs": 4,
+    "num_resets_per_eval": 0,
+    "episode_length": 1000,
+    "action_repeat": 1,
+    "unroll_length": 40,
+    "batch_size": 128,
+    "num_minibatches": 4,
+    "num_updates_per_batch": 3,
+    "discounting": 0.99,
+    "learning_rate": 3.5e-05,
+    "learning_rate_schedule": "ADAPTIVE_KL",
+    "learning_rate_schedule_min_lr": 6e-06,
+    "learning_rate_schedule_max_lr": 3.5e-05,
+    "desired_kl": 0.008,
+    "clipping_epsilon": 0.15,
+    "entropy_cost": 0.009,
+    "max_grad_norm": 1.0,
+    "reward_scaling": 1.0,
+    "normalize_observations": true,
+    "deterministic_eval": true,
+    "seed": 20261112,
+    "log_training_metrics": true,
+    "training_metrics_steps": 122880
+  },
+  "network": {
+    "policy_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "policy_obs_key": "state",
+    "value_obs_key": "privileged_state",
+    "distribution_type": "tanh_normal",
+    "noise_std_type": "scalar",
+    "init_noise_std": 1.0,
+    "state_dependent_std": false,
+    "mean_clip_scale": null,
+    "use_distributional_critic": false
+  },
+  "warm_start_checkpoint": "outputs/3050ti_v17_balance/checkpoints/000016384000",
+  "simulator_harness_used_in_training": false,
+  "joint_action_contract_changed": false,
+  "instructor_evaluator_modified": false,
+  "evaluator_modified": false,
+  "experimental_objective": true,
+  "experimental_command_axis_probabilities": [
+    0.27,
+    0.29,
+    0.11,
+    0.11,
+    0.11,
+    0.11
+  ],
+  "experimental_reward_terms": "Keep V17 completed-swing stride balancing and smooth actions; add command-relative cross-track and turn radius penalties; reduce excessive foot lifts and improve bilateral height symmetry",
+  "experimental_lift_targets_m": {
+    "forward": 0.011,
+    "backward": 0.013,
+    "lateral": 0.012,
+    "turn": 0.013
+  },
+  "source_best_policy": "V17 final: 103/816 strict passes, 815/816 smooth, 16 falls",
+  "experimental_version": "V18_PathControl"
+}

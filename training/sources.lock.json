@@ -1,0 +1,568 @@
+{
+  "schema": "miniduck_official_headless_sources",
+  "training_commit": "b9be205ac64488c23504ca42e5ec790337adeec3",
+  "training_url": "https://github.com/apirrone/Open_Duck_Playground",
+  "runtime_commit": "376de65435c93486347cd601a31aa96951799896",
+  "generator_commit": "3d7bc6fd80e6c35587b2a5279314d946cf63456b",
+  "fetched_official_files": [
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/README.md",
+      "sha256": "8c4d3cb707c87480d797994328a917f05d1396863663f82b09bf78907d5c22b3"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "scripts/v2_rl_walk_mujoco.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/scripts/v2_rl_walk_mujoco.py",
+      "sha256": "288a9d17a32887e3d2d440312f528ff60c8f41ffc661e223a57c755004ca7bf0"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/onnx_infer.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/onnx_infer.py",
+      "sha256": "33fdd29001d398d8538b3c1a0a302c69c3149094a3f6343df6a5a10e254445ce"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/raw_imu.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/raw_imu.py",
+      "sha256": "10fa1c1c90d81c830fc4c7a441ee75c7d410317831b377bed6661650150914b0"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/rustypot_position_hwi.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/rustypot_position_hwi.py",
+      "sha256": "ec15bcb576dd17402e4e8092264f7116d2fdf44381f704398f9cac206607ae46"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/rl_utils.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/rl_utils.py",
+      "sha256": "49cd27d5697fcfbd8d51002280b3145dc4e78bbc873d8b61725f75aec69667fe"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/poly_reference_motion.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/poly_reference_motion.py",
+      "sha256": "9201c16743133ed63c87163d02c00738a280bff82e4f49a96de017a5f9ed94c4"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/feet_contacts.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/feet_contacts.py",
+      "sha256": "184157f59f34dcd55a8c8e99c7d311f6361da21d204449b2e33a033d2d6b1d62"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/xbox_controller.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/xbox_controller.py",
+      "sha256": "cb6b646237751885ee71e8fbb4af1c045dea23928993a38f7b50764440575b27"
+    },
+    {
+      "repo": "Open_Duck_Mini_Runtime",
+      "commit": "376de65435c93486347cd601a31aa96951799896",
+      "path": "mini_bdx_runtime/mini_bdx_runtime/duck_config.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_Mini_Runtime/376de65435c93486347cd601a31aa96951799896/mini_bdx_runtime/mini_bdx_runtime/duck_config.py",
+      "sha256": "4cf3320e66fa5e0557e9a474f994a5f5e0b2aacb58c254fbb753073f515e4df3"
+    },
+    {
+      "repo": "Open_Duck_reference_motion_generator",
+      "commit": "3d7bc6fd80e6c35587b2a5279314d946cf63456b",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_reference_motion_generator/3d7bc6fd80e6c35587b2a5279314d946cf63456b/README.md",
+      "sha256": "fb90910d04b5312ed1203e1f6c55c56945859c7ab0558cac2537cb3f419968aa"
+    },
+    {
+      "repo": "Open_Duck_reference_motion_generator",
+      "commit": "3d7bc6fd80e6c35587b2a5279314d946cf63456b",
+      "path": "scripts/auto_waddle.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_reference_motion_generator/3d7bc6fd80e6c35587b2a5279314d946cf63456b/scripts/auto_waddle.py",
+      "sha256": "3df6fa6bb1f5900d33d41f768c013dfafdde096302e35351f276a8d5d7969a77"
+    },
+    {
+      "repo": "Open_Duck_reference_motion_generator",
+      "commit": "3d7bc6fd80e6c35587b2a5279314d946cf63456b",
+      "path": "scripts/fit_poly.py",
+      "url": "https://raw.githubusercontent.com/apirrone/Open_Duck_reference_motion_generator/3d7bc6fd80e6c35587b2a5279314d946cf63456b/scripts/fit_poly.py",
+      "sha256": "af4c2e1889989489fea746a45e1d95f738791242a0ea7ae6dfce982b22cada61"
+    }
+  ],
+  "copied_existing_model": [
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/open_duck_mini_v2_no_head.xml",
+      "path": "models/open_duck_mini_v2_no_head.xml",
+      "sha256": "db4c7aec4b852ea319222946bf9c81dda76bde922aa993f2539f7901e300ae8b"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/scene_flat_terrain_no_head.xml",
+      "path": "models/scene_flat_terrain_no_head.xml",
+      "sha256": "1c204161129db0980fdeba82565ea3ad8411f2d805599bc87a43c3123a978579"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/roll_motor_bottom.stl",
+      "path": "models/assets/roll_motor_bottom.stl",
+      "sha256": "3dc60095901ac2332cfb798dcd53149c2e98abeb636637f6bd7e8b9757fa9ecf"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/right_antenna_holder.stl",
+      "path": "models/assets/right_antenna_holder.stl",
+      "sha256": "39604b35cbe5f0070371fc460e51f89b09c20a06c003bff9cf87f7685234648a"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_front.stl",
+      "path": "models/assets/body_front.stl",
+      "sha256": "5c98c85f91a979df57ecda622b64f35689efd2d076df0ca584186daf773cb47c"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/trunk_bottom.stl",
+      "path": "models/assets/trunk_bottom.stl",
+      "sha256": "d2382a154ccb241911225a560cf49985d363d476699a9198eb4ad9d5bfbb5e36"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/neck_left_sheet.stl",
+      "path": "models/assets/neck_left_sheet.stl",
+      "sha256": "2dc8e910a537509a018191c4e2a0b535b78c4ff822b6d2cf39f34427c83e38a6"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head_pitch_to_yaw.stl",
+      "path": "models/assets/head_pitch_to_yaw.stl",
+      "sha256": "a45c8dc5fb75ec001fd1e94185db635c60aa68f163482395d6c55db4ac678238"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_roll_to_pitch.stl",
+      "path": "models/assets/left_roll_to_pitch.stl",
+      "sha256": "1af14b0e3bef3298d20f3d5b985848aaf9dc69097c8b449c43fc63181ee01d66"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_right_sheet.part",
+      "path": "models/assets/left_knee_to_ankle_right_sheet.part",
+      "sha256": "5635b8172c1ac46999f4d0899dbb89a5e6df4540f378aaa81b3f9dce00e27483"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head_yaw_to_roll.part",
+      "path": "models/assets/head_yaw_to_roll.part",
+      "sha256": "1da67928504d698ea2413d9bdd3778aa45dda2446f49e102943250ebf779aaff"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/roll_motor_top.stl",
+      "path": "models/assets/roll_motor_top.stl",
+      "sha256": "89872314b73e926dc1a37dc4d0d4756bf74e82316a8f207cb160924ec0372e62"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_roll_to_pitch.part",
+      "path": "models/assets/left_roll_to_pitch.part",
+      "sha256": "c3c3f7fe8659d6748c5b7e745ef5848c7cb7d4f19727eaeba81621c9c256fb3e"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/trunk_bottom.part",
+      "path": "models/assets/trunk_bottom.part",
+      "sha256": "75bbb1cbb506d64c7ab28847ad8c8883e851e1615ff6643f52c02ecb8b1f3c9d"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head.part",
+      "path": "models/assets/head.part",
+      "sha256": "cc480ddf4b831a825ad17da6f6a44b8ef7288ba6be270fc974bf7bb1af702a3a"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_top.stl",
+      "path": "models/assets/foot_top.stl",
+      "sha256": "0712dd6aec2e6d6c821b8bfcd0ba71bf7c8017f63889de5f6847e62814624a40"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/right_cache.part",
+      "path": "models/assets/right_cache.part",
+      "sha256": "d43b90dadbefd8fd802704a4f31c70f9d4a30331ea50b441b8034006191997f9"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_left_sheet.part",
+      "path": "models/assets/left_knee_to_ankle_left_sheet.part",
+      "sha256": "fe4be14513a0fec1bfa18f2fb32d4884a8d37c56d4fe06d898f30acc94dd80d2"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_cache.stl",
+      "path": "models/assets/left_cache.stl",
+      "sha256": "8b50aa42f2f34b1e99c0702e6d6d64ee1b0a7fa7e856d97558b2388310930f85"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head_pitch_to_yaw.part",
+      "path": "models/assets/head_pitch_to_yaw.part",
+      "sha256": "78baf1ec15233ac184865f2fe76dea7fa38e9bc2c141ef16fa2b8cb220f0ba6c"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head_yaw_to_roll.stl",
+      "path": "models/assets/head_yaw_to_roll.stl",
+      "sha256": "3a94ac2824e94326565a3e07f8794c9246c90f78c119a4577835b9c70745557b"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/right_roll_to_pitch.stl",
+      "path": "models/assets/right_roll_to_pitch.stl",
+      "sha256": "22d3e6f5e0afd386bc0bf288077ae99f3822f82ea4c1e6e47bd36fdcc21d1599"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head_bot_sheet.part",
+      "path": "models/assets/head_bot_sheet.part",
+      "sha256": "0b4822f721fc94ef42391e4649a0a5b6d107b4c8acbea14a801275f3b66857dd"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_back.part",
+      "path": "models/assets/body_back.part",
+      "sha256": "d64ddde2cb95f25bd21bbf265909a3506cf222c8b28a086a5d9dcf1804ed455c"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/leg_spacer.stl",
+      "path": "models/assets/leg_spacer.stl",
+      "sha256": "4f23745dac3598daf9bf6089e3864a318d091a5613af8544aecf3e68d6a6772e"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_antenna_holder.stl",
+      "path": "models/assets/left_antenna_holder.stl",
+      "sha256": "01536add58f330d36fd9c63c4a6caeb414a1d931a27e501f63567a0785f93d23"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_right_sheet.stl",
+      "path": "models/assets/left_knee_to_ankle_right_sheet.stl",
+      "sha256": "2518ec33ff2b018304b80026603d3f88e8e41f27474b5f43f1f7e4b5e10c1461"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/right_antenna_holder.part",
+      "path": "models/assets/right_antenna_holder.part",
+      "sha256": "1775332a2ec1d7f195c4fcdca005d58ce91c3ccbb999a9f11ae5ce09d879981d"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_left_sheet.stl",
+      "path": "models/assets/left_knee_to_ankle_left_sheet.stl",
+      "sha256": "e69aff1a7baeedd18676348ea72d185229722f8b1348bb5b2ffcafc7de9715bf"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/neck_right_sheet.stl",
+      "path": "models/assets/neck_right_sheet.stl",
+      "sha256": "afd4c04b1081a0a68d92a017fabc16d093f1ddeed52a212b5e50585cc2bb928e"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_cache.part",
+      "path": "models/assets/left_cache.part",
+      "sha256": "bd984bafea44bf64a8cfc61601356cbb994f032baa86cb8a40bcc89d6f178888"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_top.part",
+      "path": "models/assets/foot_top.part",
+      "sha256": "c226e02813caa61068416b5f242ba638af7fecc14fb30256a35f8bcf152dfe68"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/antenna.part",
+      "path": "models/assets/antenna.part",
+      "sha256": "f8686e0ce3162dff2b0379f1e3b11f993668552118ab77cd9e849f70642ffa9d"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_bottom_tpu.stl",
+      "path": "models/assets/foot_bottom_tpu.stl",
+      "sha256": "dfa3c58757e1d838b462d225c2dbfbb517e8fc57e3c6a9979c4894c801386e8a"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/roll_motor_bottom.part",
+      "path": "models/assets/roll_motor_bottom.part",
+      "sha256": "8f8285668819909491715bc756b23ae2c83f93abd56e25367d774a025b2a1343"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/right_roll_to_pitch.part",
+      "path": "models/assets/right_roll_to_pitch.part",
+      "sha256": "92158c4d21ac0cfb37b3376425c1224b5a9be83f2ba7494f2fb65dd8932b4acf"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_middle_bottom.part",
+      "path": "models/assets/body_middle_bottom.part",
+      "sha256": "2e868ff58996821496e33a2fdb79152dd2bc2f03e0865fed1e427a52d850ce8f"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_bottom_tpu.part",
+      "path": "models/assets/foot_bottom_tpu.part",
+      "sha256": "a3d1d50d257effd4182dc34f853b69d21b2e9c688440cce7a2c5e4e84968f454"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_side.stl",
+      "path": "models/assets/foot_side.stl",
+      "sha256": "3d564b42ef9c2bae340fd0b06cfadfe905c713ff84ad40b21d4181128d225138"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_middle_top.stl",
+      "path": "models/assets/body_middle_top.stl",
+      "sha256": "0929c3d0c45b9b41273b1333655c467bec994f6489df5ea2c7c1298e4c4d7d39"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head_bot_sheet.stl",
+      "path": "models/assets/head_bot_sheet.stl",
+      "sha256": "39cdafc528646e1ca627b357e8f9886a9f51df3d53dcfd566d3b7979fd592953"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/left_antenna_holder.part",
+      "path": "models/assets/left_antenna_holder.part",
+      "sha256": "0afc1025600bada6da07424523818be862effe3c07d308cb8bf738469ffbc74c"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/head.stl",
+      "path": "models/assets/head.stl",
+      "sha256": "e81b30c44d10d93194091d5fbb65bd4ccb6bd4e9504c027344c247d2ffc6eaf4"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_side.part",
+      "path": "models/assets/foot_side.part",
+      "sha256": "a8ed48cd0ae1486e7d76968519c813dd145d3d75187e00f35224e094fde31aa4"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/leg_spacer.part",
+      "path": "models/assets/leg_spacer.part",
+      "sha256": "4d6057ba1f6496e4b2614cd60bf3e73fe218e87e36fbe59e0b4cdcf4c30a45fc"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_front.part",
+      "path": "models/assets/body_front.part",
+      "sha256": "d058d2332d8dbdcc47c03553ccab01b399450643f5803a1eab23e8a41dcea270"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/neck_right_sheet.part",
+      "path": "models/assets/neck_right_sheet.part",
+      "sha256": "8a2547b2b264d04ce156d0ad2ef2eab4a6c3cff0ac133bbc51a9f0844f3c16bc"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_bottom_pla.part",
+      "path": "models/assets/foot_bottom_pla.part",
+      "sha256": "d783f9573903395c3448fbd6986373511c7e77d675a1c3c5806ddfe4bb544858"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_back.stl",
+      "path": "models/assets/body_back.stl",
+      "sha256": "7166e8ccd5aa659566bf84c659a36c33248740a18d1eb04b0e34904dde71e733"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_middle_top.part",
+      "path": "models/assets/body_middle_top.part",
+      "sha256": "cd12f5e33424cae46217ce30546c54475999688227423dfe059b28feb631a221"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/foot_bottom_pla.stl",
+      "path": "models/assets/foot_bottom_pla.stl",
+      "sha256": "4290199f08b3e8eb4ecd4f07c32c4d77ecf82839396ccd7d6062eea96cef8e6d"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/roll_motor_top.part",
+      "path": "models/assets/roll_motor_top.part",
+      "sha256": "489d44a719b8c576a8bcbd392c9977319ab69169a01d4b17977c9696165da947"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/antenna.stl",
+      "path": "models/assets/antenna.stl",
+      "sha256": "8d18ff3ed5dc5beb89c15b95fc886e4d57f5fd8f76969532fe83f679eb0f08e6"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/trunk_top.part",
+      "path": "models/assets/trunk_top.part",
+      "sha256": "987bf0e403c4349a0ce1aae1a0058ed19b3845f5e0ed18b917f5180a95dcb8c9"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/right_cache.stl",
+      "path": "models/assets/right_cache.stl",
+      "sha256": "391a1477b223cea4bbea37a64d154188294093c677cc52f62880ec7f001f061e"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/trunk_top.stl",
+      "path": "models/assets/trunk_top.stl",
+      "sha256": "943a7c75a81ede71fc985ecc37ccd8efec05b9be604302e04af8c9fa3a516c16"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/hfield.png",
+      "path": "models/assets/hfield.png",
+      "sha256": "9e2fc5b8a1979fec9fc8f9c72aa0c249aaecb5876813f739bc3a1e675450e926"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/body_middle_bottom.stl",
+      "path": "models/assets/body_middle_bottom.stl",
+      "sha256": "3f91cfeeffc197d39a5e11e26811825cbffdaedcc3eea0f4195d701f994eb203"
+    },
+    {
+      "source": "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/xmls/assets/neck_left_sheet.part",
+      "path": "models/assets/neck_left_sheet.part",
+      "sha256": "08f8c1a1ea84071d3fa2de7625c5a97ce4341d6ff415d7449753a56e182d8596"
+    }
+  ],
+  "sha256": {
+    "upstream/Open_Duck_Playground/aze": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upstream/Open_Duck_Playground/README.md": "aaa2d08ad4772225767c9c8d5b0fb36b41ea19b79c4b4576228b6078f07851ae",
+    "upstream/Open_Duck_Playground/pyproject.toml": "cb038260dc8c0c5921a98e7eba6638c44937d7c656877670ff0d1d51faff7b14",
+    "upstream/Open_Duck_Playground/.gitignore": "4c343a6ded01dd31c82d0e794e0fa0c501eb5e6818198e0779dc00a113c5bab8",
+    "upstream/Open_Duck_Playground/playground/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/mujoco_infer.py": "67a933e043fe54a3bf252524e71fbb8a7eff973e8bb693d9fe1f1d6f323b11ed",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/ref_motion_viewer.py": "78c267d86d7de9a942c9bd4007990369eb39a7dae7a410acaa316dd9da0a5322",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/custom_rewards_numpy.py": "51422e858c4058f5c114004ab6ebd7900cbae544f09aaf430f9398adf9032333",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/joystick.py": "7ac0c1ca9a6df7e5db3bf49e7fa1c5e7057fa607e55c86c7582c8381857d3870",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/runner.py": "f4ee421a2edb83fb7ebba10f9f331c9553d15987e608eac995fb5317cab486f4",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/mujoco_infer_base.py": "4c8fd11e4659126d49985a9c048e1cb5a5cfde5f4d54cdfe433e4b165d3b0ab1",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/base.py": "0e90b98b113c2e5ff4abd34b64482e3f1b3d365ef95481d1838f8b855de99988",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/custom_rewards.py": "9584cccab861f15b4311b6b9d64b395670327dc9c747abded96e1adedb48ed06",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/constants.py": "8fafc240bfb8e70c93b722d89148cffb03688882fd4e6250735eccdf53363374",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/standing.py": "123419cb68f3dcf0908b3c77e4c98206de48d719058d38998ddcd69ef32dcdd6",
+    "upstream/Open_Duck_Playground/playground/common/rewards_numpy.py": "f1dba8838b29fdc4701bc3759e2533fa9d51ec550c8f70b83a23d3de64b97f48",
+    "upstream/Open_Duck_Playground/playground/common/utils.py": "dbeb9fd88bb41aaca5ab242a954cbae7ae9755b7f13ff2d7d2b27cc9094a284c",
+    "upstream/Open_Duck_Playground/playground/common/rewards.py": "f7e939a5dd221b9b5f6f9a0d04e5622cb94cf447d04cffcf14c9ff1e808f1340",
+    "upstream/Open_Duck_Playground/playground/common/poly_reference_motion_numpy.py": "585e783722ffb403a14288aafc1fcdf86c8a5d1b39949171a3b2d918028c4406",
+    "upstream/Open_Duck_Playground/playground/common/export_onnx.py": "30bc705bf59babb59c5ba3045b601c838db00ebb569bb9fc6aa520f1e61139cc",
+    "upstream/Open_Duck_Playground/playground/common/runner.py": "226faa0a16b5dc013dd1006f1f9b1893ef8940868d67d6942d46dbcb28ed3659",
+    "upstream/Open_Duck_Playground/playground/common/randomize.py": "db03f9ed29b28e92ad4d8a9aa6a64b8ed6de523cace5c5374c1dd7ecefd1fdf9",
+    "upstream/Open_Duck_Playground/playground/common/plot_saved_obs.py": "911fe1de5668c31fdc2a10a4285b8343c04fd4f662a38207d6f06a91fd4e0a8e",
+    "upstream/Open_Duck_Playground/playground/common/onnx_infer.py": "e610c2b94d15cd0ea4be1c0cee8853dc33b10c3b440e6d9bb1b1bb73168f34f2",
+    "upstream/Open_Duck_Playground/playground/common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "upstream/Open_Duck_Playground/playground/common/poly_reference_motion.py": "cc2430d82a9e41bf2081a4a9bed45731a43aad8b860e5b168f5850eb3748cf21",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/open_duck_mini_v2_backlash.xml": "11e922dc9524716e9f54b2fd8be54133fa65efbc61de96ddc846d991de1c9d38",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/open_duck_mini_v2.xml": "968b18de4e3f55b31252155f52779fa490989f5da92bc9b308e0bb4e81d6bb5c",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/scene_flat_terrain_backlash.xml": "33af97247d6a876cf47c9e37185cb71bd09f6793bc0f62d90cbe2a91caa3ba63",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/joints_properties.xml": "abbcc92761943befe3a24b1c13e82c62c5b8c2914303818f3c870b1f51cd45ed",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/sensors.xml": "c7ad6507a01eaa06e71733a484947d58972a91dca43c74a174d327b87a6d86f7",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/config.json": "8d12028b6aed38fb44223c1c71b24a1a1c011fc85e0236f36a7165d2982ee646",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/scene_rough_terrain_backlash.xml": "879768817f5ae5d2c01b5494f855686bb10d1ec444a404efeced8f5766574ffc",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/scene_flat_terrain.xml": "f087afa8bbe13f92e934d4a03571f2134abe7d5bb963fce22eec04822e9ae6d0",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/data/polynomial_coefficients.pkl": "5850c0610ed89e2860e7047f9ee27d8412462e1199752952c3c2a0efd2cb7a25",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/roll_motor_bottom.stl": "3dc60095901ac2332cfb798dcd53149c2e98abeb636637f6bd7e8b9757fa9ecf",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/right_antenna_holder.stl": "39604b35cbe5f0070371fc460e51f89b09c20a06c003bff9cf87f7685234648a",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_front.stl": "5c98c85f91a979df57ecda622b64f35689efd2d076df0ca584186daf773cb47c",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/trunk_bottom.stl": "d2382a154ccb241911225a560cf49985d363d476699a9198eb4ad9d5bfbb5e36",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/neck_left_sheet.stl": "2dc8e910a537509a018191c4e2a0b535b78c4ff822b6d2cf39f34427c83e38a6",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head_pitch_to_yaw.stl": "a45c8dc5fb75ec001fd1e94185db635c60aa68f163482395d6c55db4ac678238",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_roll_to_pitch.stl": "1af14b0e3bef3298d20f3d5b985848aaf9dc69097c8b449c43fc63181ee01d66",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_right_sheet.part": "5635b8172c1ac46999f4d0899dbb89a5e6df4540f378aaa81b3f9dce00e27483",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head_yaw_to_roll.part": "1da67928504d698ea2413d9bdd3778aa45dda2446f49e102943250ebf779aaff",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/roll_motor_top.stl": "89872314b73e926dc1a37dc4d0d4756bf74e82316a8f207cb160924ec0372e62",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_roll_to_pitch.part": "c3c3f7fe8659d6748c5b7e745ef5848c7cb7d4f19727eaeba81621c9c256fb3e",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/trunk_bottom.part": "75bbb1cbb506d64c7ab28847ad8c8883e851e1615ff6643f52c02ecb8b1f3c9d",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head.part": "cc480ddf4b831a825ad17da6f6a44b8ef7288ba6be270fc974bf7bb1af702a3a",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_top.stl": "0712dd6aec2e6d6c821b8bfcd0ba71bf7c8017f63889de5f6847e62814624a40",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/right_cache.part": "d43b90dadbefd8fd802704a4f31c70f9d4a30331ea50b441b8034006191997f9",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_left_sheet.part": "fe4be14513a0fec1bfa18f2fb32d4884a8d37c56d4fe06d898f30acc94dd80d2",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_cache.stl": "8b50aa42f2f34b1e99c0702e6d6d64ee1b0a7fa7e856d97558b2388310930f85",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head_pitch_to_yaw.part": "78baf1ec15233ac184865f2fe76dea7fa38e9bc2c141ef16fa2b8cb220f0ba6c",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head_yaw_to_roll.stl": "3a94ac2824e94326565a3e07f8794c9246c90f78c119a4577835b9c70745557b",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/right_roll_to_pitch.stl": "22d3e6f5e0afd386bc0bf288077ae99f3822f82ea4c1e6e47bd36fdcc21d1599",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head_bot_sheet.part": "0b4822f721fc94ef42391e4649a0a5b6d107b4c8acbea14a801275f3b66857dd",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_back.part": "d64ddde2cb95f25bd21bbf265909a3506cf222c8b28a086a5d9dcf1804ed455c",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/leg_spacer.stl": "4f23745dac3598daf9bf6089e3864a318d091a5613af8544aecf3e68d6a6772e",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_antenna_holder.stl": "01536add58f330d36fd9c63c4a6caeb414a1d931a27e501f63567a0785f93d23",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_right_sheet.stl": "2518ec33ff2b018304b80026603d3f88e8e41f27474b5f43f1f7e4b5e10c1461",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/right_antenna_holder.part": "1775332a2ec1d7f195c4fcdca005d58ce91c3ccbb999a9f11ae5ce09d879981d",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_knee_to_ankle_left_sheet.stl": "e69aff1a7baeedd18676348ea72d185229722f8b1348bb5b2ffcafc7de9715bf",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/neck_right_sheet.stl": "afd4c04b1081a0a68d92a017fabc16d093f1ddeed52a212b5e50585cc2bb928e",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_cache.part": "bd984bafea44bf64a8cfc61601356cbb994f032baa86cb8a40bcc89d6f178888",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_top.part": "c226e02813caa61068416b5f242ba638af7fecc14fb30256a35f8bcf152dfe68",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/antenna.part": "f8686e0ce3162dff2b0379f1e3b11f993668552118ab77cd9e849f70642ffa9d",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_bottom_tpu.stl": "dfa3c58757e1d838b462d225c2dbfbb517e8fc57e3c6a9979c4894c801386e8a",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/roll_motor_bottom.part": "8f8285668819909491715bc756b23ae2c83f93abd56e25367d774a025b2a1343",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/right_roll_to_pitch.part": "92158c4d21ac0cfb37b3376425c1224b5a9be83f2ba7494f2fb65dd8932b4acf",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_middle_bottom.part": "2e868ff58996821496e33a2fdb79152dd2bc2f03e0865fed1e427a52d850ce8f",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_bottom_tpu.part": "a3d1d50d257effd4182dc34f853b69d21b2e9c688440cce7a2c5e4e84968f454",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_side.stl": "3d564b42ef9c2bae340fd0b06cfadfe905c713ff84ad40b21d4181128d225138",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_middle_top.stl": "0929c3d0c45b9b41273b1333655c467bec994f6489df5ea2c7c1298e4c4d7d39",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head_bot_sheet.stl": "39cdafc528646e1ca627b357e8f9886a9f51df3d53dcfd566d3b7979fd592953",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/left_antenna_holder.part": "0afc1025600bada6da07424523818be862effe3c07d308cb8bf738469ffbc74c",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/head.stl": "e81b30c44d10d93194091d5fbb65bd4ccb6bd4e9504c027344c247d2ffc6eaf4",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_side.part": "a8ed48cd0ae1486e7d76968519c813dd145d3d75187e00f35224e094fde31aa4",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/leg_spacer.part": "4d6057ba1f6496e4b2614cd60bf3e73fe218e87e36fbe59e0b4cdcf4c30a45fc",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_front.part": "d058d2332d8dbdcc47c03553ccab01b399450643f5803a1eab23e8a41dcea270",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/neck_right_sheet.part": "8a2547b2b264d04ce156d0ad2ef2eab4a6c3cff0ac133bbc51a9f0844f3c16bc",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_bottom_pla.part": "d783f9573903395c3448fbd6986373511c7e77d675a1c3c5806ddfe4bb544858",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_back.stl": "7166e8ccd5aa659566bf84c659a36c33248740a18d1eb04b0e34904dde71e733",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_middle_top.part": "cd12f5e33424cae46217ce30546c54475999688227423dfe059b28feb631a221",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/foot_bottom_pla.stl": "4290199f08b3e8eb4ecd4f07c32c4d77ecf82839396ccd7d6062eea96cef8e6d",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/roll_motor_top.part": "489d44a719b8c576a8bcbd392c9977319ab69169a01d4b17977c9696165da947",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/antenna.stl": "8d18ff3ed5dc5beb89c15b95fc886e4d57f5fd8f76969532fe83f679eb0f08e6",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/trunk_top.part": "987bf0e403c4349a0ce1aae1a0058ed19b3845f5e0ed18b917f5180a95dcb8c9",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/right_cache.stl": "391a1477b223cea4bbea37a64d154188294093c677cc52f62880ec7f001f061e",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/trunk_top.stl": "943a7c75a81ede71fc985ecc37ccd8efec05b9be604302e04af8c9fa3a516c16",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/hfield.png": "9e2fc5b8a1979fec9fc8f9c72aa0c249aaecb5876813f739bc3a1e675450e926",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/body_middle_bottom.stl": "3f91cfeeffc197d39a5e11e26811825cbffdaedcc3eea0f4195d701f994eb203",
+    "upstream/Open_Duck_Playground/playground/open_duck_mini_v2/xmls/assets/neck_left_sheet.part": "08f8c1a1ea84071d3fa2de7625c5a97ce4341d6ff415d7449753a56e182d8596",
+    "upstream/Open_Duck_Mini_Runtime/README.md": "8c4d3cb707c87480d797994328a917f05d1396863663f82b09bf78907d5c22b3",
+    "upstream/Open_Duck_Mini_Runtime/scripts/v2_rl_walk_mujoco.py": "288a9d17a32887e3d2d440312f528ff60c8f41ffc661e223a57c755004ca7bf0",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/onnx_infer.py": "33fdd29001d398d8538b3c1a0a302c69c3149094a3f6343df6a5a10e254445ce",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/raw_imu.py": "10fa1c1c90d81c830fc4c7a441ee75c7d410317831b377bed6661650150914b0",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/rustypot_position_hwi.py": "ec15bcb576dd17402e4e8092264f7116d2fdf44381f704398f9cac206607ae46",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/rl_utils.py": "49cd27d5697fcfbd8d51002280b3145dc4e78bbc873d8b61725f75aec69667fe",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/poly_reference_motion.py": "9201c16743133ed63c87163d02c00738a280bff82e4f49a96de017a5f9ed94c4",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/feet_contacts.py": "184157f59f34dcd55a8c8e99c7d311f6361da21d204449b2e33a033d2d6b1d62",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/xbox_controller.py": "cb6b646237751885ee71e8fbb4af1c045dea23928993a38f7b50764440575b27",
+    "upstream/Open_Duck_Mini_Runtime/mini_bdx_runtime/mini_bdx_runtime/duck_config.py": "4cf3320e66fa5e0557e9a474f994a5f5e0b2aacb58c254fbb753073f515e4df3",
+    "upstream/Open_Duck_reference_motion_generator/README.md": "fb90910d04b5312ed1203e1f6c55c56945859c7ab0558cac2537cb3f419968aa",
+    "upstream/Open_Duck_reference_motion_generator/scripts/auto_waddle.py": "3df6fa6bb1f5900d33d41f768c013dfafdde096302e35351f276a8d5d7969a77",
+    "upstream/Open_Duck_reference_motion_generator/scripts/fit_poly.py": "af4c2e1889989489fea746a45e1d95f738791242a0ea7ae6dfce982b22cada61",
+    "models/open_duck_mini_v2_no_head.xml": "db4c7aec4b852ea319222946bf9c81dda76bde922aa993f2539f7901e300ae8b",
+    "models/scene_flat_terrain_no_head.xml": "1c204161129db0980fdeba82565ea3ad8411f2d805599bc87a43c3123a978579",
+    "models/assets/roll_motor_bottom.stl": "3dc60095901ac2332cfb798dcd53149c2e98abeb636637f6bd7e8b9757fa9ecf",
+    "models/assets/right_antenna_holder.stl": "39604b35cbe5f0070371fc460e51f89b09c20a06c003bff9cf87f7685234648a",
+    "models/assets/body_front.stl": "5c98c85f91a979df57ecda622b64f35689efd2d076df0ca584186daf773cb47c",
+    "models/assets/trunk_bottom.stl": "d2382a154ccb241911225a560cf49985d363d476699a9198eb4ad9d5bfbb5e36",
+    "models/assets/neck_left_sheet.stl": "2dc8e910a537509a018191c4e2a0b535b78c4ff822b6d2cf39f34427c83e38a6",
+    "models/assets/head_pitch_to_yaw.stl": "a45c8dc5fb75ec001fd1e94185db635c60aa68f163482395d6c55db4ac678238",
+    "models/assets/left_roll_to_pitch.stl": "1af14b0e3bef3298d20f3d5b985848aaf9dc69097c8b449c43fc63181ee01d66",
+    "models/assets/left_knee_to_ankle_right_sheet.part": "5635b8172c1ac46999f4d0899dbb89a5e6df4540f378aaa81b3f9dce00e27483",
+    "models/assets/head_yaw_to_roll.part": "1da67928504d698ea2413d9bdd3778aa45dda2446f49e102943250ebf779aaff",
+    "models/assets/roll_motor_top.stl": "89872314b73e926dc1a37dc4d0d4756bf74e82316a8f207cb160924ec0372e62",
+    "models/assets/left_roll_to_pitch.part": "c3c3f7fe8659d6748c5b7e745ef5848c7cb7d4f19727eaeba81621c9c256fb3e",
+    "models/assets/trunk_bottom.part": "75bbb1cbb506d64c7ab28847ad8c8883e851e1615ff6643f52c02ecb8b1f3c9d",
+    "models/assets/head.part": "cc480ddf4b831a825ad17da6f6a44b8ef7288ba6be270fc974bf7bb1af702a3a",
+    "models/assets/foot_top.stl": "0712dd6aec2e6d6c821b8bfcd0ba71bf7c8017f63889de5f6847e62814624a40",
+    "models/assets/right_cache.part": "d43b90dadbefd8fd802704a4f31c70f9d4a30331ea50b441b8034006191997f9",
+    "models/assets/left_knee_to_ankle_left_sheet.part": "fe4be14513a0fec1bfa18f2fb32d4884a8d37c56d4fe06d898f30acc94dd80d2",
+    "models/assets/left_cache.stl": "8b50aa42f2f34b1e99c0702e6d6d64ee1b0a7fa7e856d97558b2388310930f85",
+    "models/assets/head_pitch_to_yaw.part": "78baf1ec15233ac184865f2fe76dea7fa38e9bc2c141ef16fa2b8cb220f0ba6c",
+    "models/assets/head_yaw_to_roll.stl": "3a94ac2824e94326565a3e07f8794c9246c90f78c119a4577835b9c70745557b",
+    "models/assets/right_roll_to_pitch.stl": "22d3e6f5e0afd386bc0bf288077ae99f3822f82ea4c1e6e47bd36fdcc21d1599",
+    "models/assets/head_bot_sheet.part": "0b4822f721fc94ef42391e4649a0a5b6d107b4c8acbea14a801275f3b66857dd",
+    "models/assets/body_back.part": "d64ddde2cb95f25bd21bbf265909a3506cf222c8b28a086a5d9dcf1804ed455c",
+    "models/assets/leg_spacer.stl": "4f23745dac3598daf9bf6089e3864a318d091a5613af8544aecf3e68d6a6772e",
+    "models/assets/left_antenna_holder.stl": "01536add58f330d36fd9c63c4a6caeb414a1d931a27e501f63567a0785f93d23",
+    "models/assets/left_knee_to_ankle_right_sheet.stl": "2518ec33ff2b018304b80026603d3f88e8e41f27474b5f43f1f7e4b5e10c1461",
+    "models/assets/right_antenna_holder.part": "1775332a2ec1d7f195c4fcdca005d58ce91c3ccbb999a9f11ae5ce09d879981d",
+    "models/assets/left_knee_to_ankle_left_sheet.stl": "e69aff1a7baeedd18676348ea72d185229722f8b1348bb5b2ffcafc7de9715bf",
+    "models/assets/neck_right_sheet.stl": "afd4c04b1081a0a68d92a017fabc16d093f1ddeed52a212b5e50585cc2bb928e",
+    "models/assets/left_cache.part": "bd984bafea44bf64a8cfc61601356cbb994f032baa86cb8a40bcc89d6f178888",
+    "models/assets/foot_top.part": "c226e02813caa61068416b5f242ba638af7fecc14fb30256a35f8bcf152dfe68",
+    "models/assets/antenna.part": "f8686e0ce3162dff2b0379f1e3b11f993668552118ab77cd9e849f70642ffa9d",
+    "models/assets/foot_bottom_tpu.stl": "dfa3c58757e1d838b462d225c2dbfbb517e8fc57e3c6a9979c4894c801386e8a",
+    "models/assets/roll_motor_bottom.part": "8f8285668819909491715bc756b23ae2c83f93abd56e25367d774a025b2a1343",
+    "models/assets/right_roll_to_pitch.part": "92158c4d21ac0cfb37b3376425c1224b5a9be83f2ba7494f2fb65dd8932b4acf",
+    "models/assets/body_middle_bottom.part": "2e868ff58996821496e33a2fdb79152dd2bc2f03e0865fed1e427a52d850ce8f",
+    "models/assets/foot_bottom_tpu.part": "a3d1d50d257effd4182dc34f853b69d21b2e9c688440cce7a2c5e4e84968f454",
+    "models/assets/foot_side.stl": "3d564b42ef9c2bae340fd0b06cfadfe905c713ff84ad40b21d4181128d225138",
+    "models/assets/body_middle_top.stl": "0929c3d0c45b9b41273b1333655c467bec994f6489df5ea2c7c1298e4c4d7d39",
+    "models/assets/head_bot_sheet.stl": "39cdafc528646e1ca627b357e8f9886a9f51df3d53dcfd566d3b7979fd592953",
+    "models/assets/left_antenna_holder.part": "0afc1025600bada6da07424523818be862effe3c07d308cb8bf738469ffbc74c",
+    "models/assets/head.stl": "e81b30c44d10d93194091d5fbb65bd4ccb6bd4e9504c027344c247d2ffc6eaf4",
+    "models/assets/foot_side.part": "a8ed48cd0ae1486e7d76968519c813dd145d3d75187e00f35224e094fde31aa4",
+    "models/assets/leg_spacer.part": "4d6057ba1f6496e4b2614cd60bf3e73fe218e87e36fbe59e0b4cdcf4c30a45fc",
+    "models/assets/body_front.part": "d058d2332d8dbdcc47c03553ccab01b399450643f5803a1eab23e8a41dcea270",
+    "models/assets/neck_right_sheet.part": "8a2547b2b264d04ce156d0ad2ef2eab4a6c3cff0ac133bbc51a9f0844f3c16bc",
+    "models/assets/foot_bottom_pla.part": "d783f9573903395c3448fbd6986373511c7e77d675a1c3c5806ddfe4bb544858",
+    "models/assets/body_back.stl": "7166e8ccd5aa659566bf84c659a36c33248740a18d1eb04b0e34904dde71e733",
+    "models/assets/body_middle_top.part": "cd12f5e33424cae46217ce30546c54475999688227423dfe059b28feb631a221",
+    "models/assets/foot_bottom_pla.stl": "4290199f08b3e8eb4ecd4f07c32c4d77ecf82839396ccd7d6062eea96cef8e6d",
+    "models/assets/roll_motor_top.part": "489d44a719b8c576a8bcbd392c9977319ab69169a01d4b17977c9696165da947",
+    "models/assets/antenna.stl": "8d18ff3ed5dc5beb89c15b95fc886e4d57f5fd8f76969532fe83f679eb0f08e6",
+    "models/assets/trunk_top.part": "987bf0e403c4349a0ce1aae1a0058ed19b3845f5e0ed18b917f5180a95dcb8c9",
+    "models/assets/right_cache.stl": "391a1477b223cea4bbea37a64d154188294093c677cc52f62880ec7f001f061e",
+    "models/assets/trunk_top.stl": "943a7c75a81ede71fc985ecc37ccd8efec05b9be604302e04af8c9fa3a516c16",
+    "models/assets/hfield.png": "9e2fc5b8a1979fec9fc8f9c72aa0c249aaecb5876813f739bc3a1e675450e926",
+    "models/assets/body_middle_bottom.stl": "3f91cfeeffc197d39a5e11e26811825cbffdaedcc3eea0f4195d701f994eb203",
+    "models/assets/neck_left_sheet.part": "08f8c1a1ea84071d3fa2de7625c5a97ce4341d6ff415d7449753a56e182d8596"
+  },
+  "model_is_official_unmodified": false,
+  "model_pose_preserved": true,
+  "hardware_access": false,
+  "existing_deployment_modified": false
+}

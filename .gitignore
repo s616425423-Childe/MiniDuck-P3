@@ -1,0 +1,38 @@
+# Python / local runtime
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.conda/
+.mypy_cache/
+.pytest_cache/
+
+# Training checkpoints, telemetry and personal machine state
+outputs/
+student_models/
+checkpoint_bundle*/
+*.tar.gz
+*.tar
+*.zip
+*.pkl
+*.pt
+*.pth
+*.safetensors
+wandb/
+tensorboard/
+backups/
+configs/handoff_active_train.json
+
+# Sensitive / hardware local
+ssh*/
+*_token*
+duck_config.json
+deployment/policies/
+deployment/logs/
+deployment/policy_backups/
+configs/handoff_active_train.json
+
+# Local manifests and intermediate handoff files
+handoff_private/
+handoff_export/

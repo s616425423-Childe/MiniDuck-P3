@@ -1,0 +1,54 @@
+{
+  "source_sha256": {
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/plant_rehearsal.py": "e35ef06f52139128b96525243deda2b94e2d444faffc93019d7a3c59d84c6c85",
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/probe_training_plants.py": "c2b9ccd85ec2e49549e1f00e4b8dc48866d6f69309a02c39eb00a5e7a7f2a6ff",
+    "/home/robot/miniduck-mujoco-baseline/scripts/contact_target_history.py": "22541a8dbc32f257065d6943b11b11da355a2e04bcc8bd558b81d40e2f517435",
+    "/home/robot/miniduck-mujoco-baseline/scripts/causal_contact_target_history.py": "bacbd0b2d5bac62596138cd6405ccfe2a2d0a997f929a04281e5e829464ba35d",
+    "/home/robot/miniduck-mujoco-baseline/scripts/passive_response_context.py": "0410b92e63d390c050d61e67214ecf5ce5bd62457a10ba200e43c7bf87bf39fe",
+    "/home/robot/miniduck-mujoco-baseline/scripts/scan_cross_condition_actuation.py": "aac5900027600d27c23f3ef91d74592ba9f40b4057187f15ac201dc85eb6dc5b",
+    "/home/robot/miniduck-mujoco-baseline/scripts/compare_contact_history_parents.py": "cb4f40fa700e292f810ca234c69f584b473561e9685bde012dde383dda240342",
+    "/home/robot/miniduck_keyboard_deployment/diagnostics/stress_response_hypothesis.py": "c1b4b850f074147b32a8081ddb11f2ca4adc19dbcd8237c1c2bce7773754b28f"
+  },
+  "extracted_definitions": {
+    "playground/open_duck_mini_v2/plant_rehearsal.py": [
+      "FIELDS",
+      "SCHEMA",
+      "fingerprint",
+      "load_bank"
+    ],
+    "playground/open_duck_mini_v2/probe_training_plants.py": [
+      "PLANT_FIELDS",
+      "apply_training_plant"
+    ],
+    "scripts/contact_target_history.py": [
+      "_ACTIVE",
+      "normal_loads",
+      "ContactTargetHistory"
+    ],
+    "scripts/causal_contact_target_history.py": [
+      "CausalContactTargetHistory",
+      "causal_contact_target_history"
+    ],
+    "scripts/passive_response_context.py": [
+      "resistance",
+      "left_knee_resistance"
+    ],
+    "scripts/scan_cross_condition_actuation.py": [
+      "GAINS",
+      "FRICTIONS",
+      "apply_actuation"
+    ],
+    "scripts/compare_contact_history_parents.py": [
+      "verify_template_sources",
+      "selected_conditions"
+    ]
+  },
+  "extra_definition": "stress_response_hypothesis.py:ResistanceStep",
+  "changes": [
+    "Independent relative imports and JOINTS literal only; physics math/field order/cache/forces unchanged",
+    "73 initial clearance0.5mm vs75 original1.5mm is selected explicitly by caller, not changed gate",
+    "Known old bank and measured hypotheses are testing conditions, not newly identified physics or new training defaults"
+  ],
+  "hardware_access": false
+}
+

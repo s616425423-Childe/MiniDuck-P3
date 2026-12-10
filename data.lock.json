@@ -1,0 +1,7 @@
+{
+  "data/geometry_bank.npz": "dba808a47bbaa4359707352d3e07fb68331e5e553c98fadcc03fd31b78d595ec",
+  "data/plant_evidence.json": "706a9a4f391c28a88d94e8d1325c884d790ad55ca900343c11b9085f03488c22",
+  "data/parent/run_config.json": "454855a3daf886d0430d7906f02012ba85fc505ffa6ccfd606b523f242510d1a",
+  "data/parent/policy_contract.json": "7a437ad751841e3679885f966e2527d757874bb60017b1de49bd999c0988223b",
+  "data/reference/motion.npz": "f3b01b81bfe2214a432af59132b6c7d72bf577cb41e57dc4af5eae89156f5065"
+}

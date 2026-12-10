@@ -1,0 +1,48 @@
+{
+  "purpose": "Gate-preserving offline73/75 interface port; no physical identification or deployment acceptance",
+  "source_sha256": {
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/deployment_gait_probe.py": "c43c5b16ac00a8e0450091f12f665d56e5fbd6855c66ce70ac8baf1bea7cbbce",
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/stress_headless.py": "b429d77497ef10a2d2fb09fd647bd85678ccc9c6191ef019a5526a47c6c33b96",
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/diagnose_headless.py": "baa378fbb4cfc2835887e0f544bfba5c95f641d3499c8c56a3eee4f3c82ff8ca",
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/periodic_gait.py": "c5081bdc3d022bb3a506b95510a5b429627cba1fcd66258eff0240dc88009fa3",
+    "/home/robot/miniduck-mujoco-baseline/playground/open_duck_mini_v2/foot_alignment.py": "896a30b52cac838729f2ae6719f91e233d49879ead757b13a29e9428d7a1421b",
+    "/home/robot/miniduck_keyboard_deployment/mini_bdx_runtime/mini_bdx_runtime/mujoco_heading_policy.py": "71ea53b43122a51cbbd45ce6488e192511ec5f7ac587605d1d1733a9d881fe06"
+  },
+  "extracted_definitions": {
+    "diagnose_headless.py": [
+      "sole_vertices",
+      "sole_heights"
+    ],
+    "periodic_gait.py": [
+      "sensor_rotation"
+    ],
+    "stress_headless.py": [
+      "COMMANDS",
+      "PROFILES",
+      "scenario",
+      "apply_plant",
+      "delayed",
+      "summarize",
+      "aggregate"
+    ],
+    "foot_alignment.py": [
+      "sole_long_axes",
+      "foot_heading_and_width",
+      "foot_alignment_statistics"
+    ],
+    "deployment_gait_probe.py": [
+      "DeploymentClock",
+      "run_case"
+    ],
+    "mujoco_heading_policy.py": [
+      "HeadingPolicy.update_heading"
+    ]
+  },
+  "changes": [
+    "Imports use independent project-local existing-equivalent metrics",
+    "73 idle phase expectation comes from strict contract [0,0];75 stays [1,0]",
+    "Only73 rootZ is FK-grounded to original control reset+.0005m;75 retains original keyframe+.0015m",
+    "No gait/path/fall gate threshold changes"
+  ],
+  "hardware_access": false
+}

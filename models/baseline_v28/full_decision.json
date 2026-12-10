@@ -1,0 +1,96 @@
+{
+  "candidate": {
+    "passes": 185,
+    "falls": 18,
+    "smooth": 816,
+    "directions": {
+      "forward": {
+        "passes": 64,
+        "falls": 0,
+        "mean_max_yaw_deg": 6.841741055188484,
+        "mean_max_cross_m": 0.058013534962309675
+      },
+      "backward": {
+        "passes": 3,
+        "falls": 10,
+        "mean_max_yaw_deg": 9.658404717465945,
+        "mean_max_cross_m": 0.1138582789036644
+      },
+      "left": {
+        "passes": 31,
+        "falls": 0,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      },
+      "right": {
+        "passes": 47,
+        "falls": 0,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      },
+      "yaw_left": {
+        "passes": 11,
+        "falls": 5,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      },
+      "yaw_right": {
+        "passes": 29,
+        "falls": 3,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      }
+    }
+  },
+  "baseline": {
+    "passes": 176,
+    "falls": 18,
+    "smooth": 816,
+    "directions": {
+      "forward": {
+        "passes": 55,
+        "falls": 0,
+        "mean_max_yaw_deg": 10.19114523773396,
+        "mean_max_cross_m": 0.06056484802600749
+      },
+      "backward": {
+        "passes": 3,
+        "falls": 10,
+        "mean_max_yaw_deg": 9.658404717465945,
+        "mean_max_cross_m": 0.1138582789036644
+      },
+      "left": {
+        "passes": 31,
+        "falls": 0,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      },
+      "right": {
+        "passes": 47,
+        "falls": 0,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      },
+      "yaw_left": {
+        "passes": 11,
+        "falls": 5,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      },
+      "yaw_right": {
+        "passes": 29,
+        "falls": 3,
+        "mean_max_yaw_deg": null,
+        "mean_max_cross_m": null
+      }
+    }
+  },
+  "selected_skills": [
+    "forward"
+  ],
+  "candidate_accepted": true,
+  "final_decision": "v28_composite",
+  "rule": ">=176 strict passes, <=18 falls, >=815 smooth, no directional loss, and improved straightness/passes without yaw degradation; else V22.",
+  "not_independent_holdout": true,
+  "physical_robot_use_authorized": false
+}

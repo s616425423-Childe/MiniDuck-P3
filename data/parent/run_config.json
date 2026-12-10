@@ -1,0 +1,200 @@
+{
+  "env": {
+    "accelerometer_bias": 0.25,
+    "action_repeat": 1,
+    "action_scale": 0.25,
+    "ang_vel_yaw": [
+      -0.8,
+      0.8
+    ],
+    "balanced_steps": true,
+    "clean_sensor_probability": 0.25,
+    "command_anchor_probability": 0.6,
+    "command_anchor_speeds": [
+      0.06,
+      0.08,
+      0.35
+    ],
+    "command_initial_fraction": 1.0,
+    "command_minimum": [
+      0.04,
+      0.06,
+      0.25
+    ],
+    "command_mode_probabilities": [
+      0.55,
+      0.25,
+      0.2
+    ],
+    "command_rehearsal_maximum": [
+      0.08,
+      0.1,
+      0.45
+    ],
+    "command_rehearsal_probability": 0.8,
+    "correlated_weak_leg_probability": 0.5,
+    "cross_track_scale": 0.03,
+    "cross_velocity_cycle_average": true,
+    "cross_velocity_scale": 0.02,
+    "ctrl_dt": 0.02,
+    "curriculum_steps": 30000,
+    "cycle_tracking_weight": 0.75,
+    "deployment_consolidation": true,
+    "deployment_repair": false,
+    "dof_vel_scale": 0.05,
+    "encoder_bias": 0.018,
+    "episode_length": 1000,
+    "evaluation": false,
+    "gait_activity_floor": 0.25,
+    "gait_period_steps": 40,
+    "gait_refinement": false,
+    "gyro_bias": 0.04,
+    "head_pitch_range": [
+      -0.78,
+      0.78
+    ],
+    "head_range_factor": 1.0,
+    "head_roll_range": [
+      -0.5,
+      0.5
+    ],
+    "head_yaw_range": [
+      -1.5,
+      1.5
+    ],
+    "heading_drift_rate": 0.008,
+    "heading_error_scale": 0.1,
+    "history_len": 0,
+    "imitation_ramp_steps": 20000,
+    "imu_mount_radians": 0.05235987755982989,
+    "lin_vel_x": [
+      -0.12,
+      0.12
+    ],
+    "lin_vel_y": [
+      -0.16,
+      0.16
+    ],
+    "line_return_gain": 0.5,
+    "line_return_speed_scale": 0.015,
+    "max_motor_velocity": 5.24,
+    "move_steps": 650,
+    "neck_pitch_range": [
+      -0.34,
+      1.1
+    ],
+    "noise_config": {
+      "action_max_delay": 3,
+      "action_min_delay": 0,
+      "delay_mode": "episode",
+      "imu_max_delay": 3,
+      "imu_min_delay": 0,
+      "level": 1.0,
+      "scales": {
+        "accelerometer": 0.05,
+        "ankle_pos": 0.08,
+        "gravity": 0.1,
+        "gyro": 0.1,
+        "hip_pos": 0.03,
+        "joint_vel": 2.5,
+        "knee_pos": 0.05,
+        "linvel": 0.1
+      }
+    },
+    "periodic_gait": true,
+    "periodic_ramp_steps": 1,
+    "push_config": {
+      "enable": true,
+      "interval_range": [
+        5.0,
+        10.0
+      ],
+      "magnitude_range": [
+        0.05,
+        0.15
+      ]
+    },
+    "push_ramp_steps": 24000,
+    "push_start_steps": 8000,
+    "reference_path": "",
+    "refinement_ramp_steps": 8000,
+    "reset_foot_clearance": 0.0015,
+    "reset_joint_noise": 0.03,
+    "reward_config": {
+      "lower_bound": -10000.0,
+      "scales": {
+        "action_acceleration": -0.08,
+        "action_rate": -0.35,
+        "alive": 1.0,
+        "cross_track": -2.5,
+        "cross_velocity": -2.0,
+        "feet_air_time": 1.5,
+        "feet_contact": 1.0,
+        "feet_load": 2.0,
+        "feet_phase": 1.5,
+        "feet_slip": -0.1,
+        "heading_error": -1.2,
+        "heading_return": -1.0,
+        "imitation_feet": 0.0,
+        "imitation_pose": 0.0,
+        "imitation_velocity": 0.0,
+        "landing_cross": 0.0,
+        "line_return": 0.0,
+        "off_axis": -0.25,
+        "orientation": -1.0,
+        "periodic_clearance": -2.0,
+        "periodic_unload": -1.5,
+        "premature_touchdown": -1.0,
+        "progress": 2.0,
+        "repeat_touchdown": -0.8,
+        "rhythm_contact": -0.6,
+        "speed_excess": 0.0,
+        "stalled": -2.0,
+        "stand_still": -0.2,
+        "straight_tracking": 3.0,
+        "stride_consistency": -0.6,
+        "support_com": -0.4,
+        "swing_air": 2.0,
+        "swing_balance": -0.6,
+        "swing_load": -2.0,
+        "swing_scuff": -0.6,
+        "swing_shortfall": -2.5,
+        "target_limit": -1.0,
+        "task_precision": 0.0,
+        "torques": -0.001,
+        "tracking_ang_vel": 4.0,
+        "tracking_error": -1.0,
+        "tracking_x": 4.0,
+        "tracking_y": 4.0,
+        "turn_swing_excess": 0.0,
+        "turn_translation_position": -3.0,
+        "turn_translation_velocity": -2.0,
+        "uncommanded_yaw": -0.5
+      },
+      "tracking_sigma": 0.01
+    },
+    "rhythm_ramp_steps": 1,
+    "scheduled_commands": true,
+    "sim_dt": 0.002,
+    "skill_replay": true,
+    "soft_joint_pos_limit_factor": 0.95,
+    "stall_grace_seconds": 0.8,
+    "stand_steps": 50,
+    "straight_ramp_steps": 1,
+    "straight_recovery": true,
+    "straight_symmetry": true,
+    "style_enabled": true,
+    "style_ramp_steps": 1,
+    "style_target_height": 0.022,
+    "support_guidance": true,
+    "support_guidance_limit": 0.025,
+    "support_ramp_steps": 1,
+    "swing_height": 0.012,
+    "swing_height_sigma": 0.006,
+    "swing_threshold": 0.3,
+    "trajectory_guarded": false,
+    "trajectory_ramp_steps": 8000,
+    "trajectory_recovery": true,
+    "velocity_filter_time": 0.12
+  }
+}
