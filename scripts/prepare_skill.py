@@ -7,6 +7,7 @@ SKILLS={
  'base':('experiments/v18/patch/training/classroom_environment.py','experiments/v18/patch/configs/train_3050ti_v18_path_control.json'),
  'left':('experiments/v22/patch/classroom_environment_left.py','experiments/v22/patch/train_3050ti_v22_left.json'),
  'forward':('experiments/v28/patch/classroom_environment_forward.py','experiments/v28/patch/train_3050ti_v28_forward.json'),
+ 'realservo':('experiments/v29/patch/classroom_environment_realservo.py','experiments/v29/patch/train_3050ti_v29_realservo.json'),
 }
 def sha(b):return hashlib.sha256(b).hexdigest()
 def main():
