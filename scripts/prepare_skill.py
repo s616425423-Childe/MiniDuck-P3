@@ -19,6 +19,8 @@ def main():
  # The handoff repository resolves assets relative to its own root. Keep the
  # canonical path as the safe default, but allow a separate clone so the
  # original training directory is never overwritten.
+ if ROOT != Path.home()/'miniducktraining_classroom' and not args.allow_noncanonical_root:
+  raise SystemExit('Use ~/miniducktraining_classroom or pass --allow-noncanonical-root for a separate handoff clone. Current '+str(ROOT))
  src,conf=SKILLS[args.skill]
  source=ROOT/src; config_source=ROOT/conf
  if not source.is_file() or not config_source.is_file():raise SystemExit('Missing versioned training patch')
