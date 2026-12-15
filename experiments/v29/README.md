@@ -52,6 +52,7 @@ Do not launch PPO until the loaded values are understood and recorded.
 Use the original training machine and its exported PPO checkpoint archive. Do not run this on the Orange Pi. Keep your original `~/miniducktraining_classroom` directory untouched; use the separate GitHub handoff clone `~/MiniDuck_GitHub_Team_Handoff_Starter`. The opt-in flag only permits this separate self-contained clone path.
 
 ```bash
+conda activate miniduck-training
 cd ~/MiniDuck_GitHub_Team_Handoff_Starter
 git fetch origin
 git switch v29-realservo-sim2real
