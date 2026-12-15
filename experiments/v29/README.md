@@ -24,6 +24,29 @@ declares `kp=13.37`, `kv=0.0`, and `forcerange="-3.23 3.23"`.
 The 2026-12-15 experiment summary cites `kp=17.8` and `forcerange ±3.35`.
 V29 intentionally does **not** change XML gains or force limits. Before training, compare the local file and the actual loaded model with the GitHub branch; do not silently train from a different actuator XML.
 
+On the training Ubuntu, inspect the source XML:
+
+```bash
+grep -n 'position kp=' \
+  training/adapted/playground/open_duck_mini_v2/xmls/open_duck_mini_v2_no_head.xml
+```
+
+Then, in the active training Conda environment, inspect the model actually loaded by the environment:
+
+```bash
+python - <<'PY'
+import sys
+sys.path[:0] = ["training", "tools"]
+from classroom_environment import ClassroomEnv
+env = ClassroomEnv()
+print("actuator kp:", env.mj_model.actuator_gainprm[:, 0].tolist())
+print("actuator force range:", env.mj_model.actuator_forcerange.tolist())
+print("ctrl_dt / sim_dt:", env._config.ctrl_dt, env._config.sim_dt)
+PY
+```
+
+Do not launch PPO until the loaded values are understood and recorded.
+
 ## Prepare and run a small warm-start pilot
 
 Use the original training machine and its exported PPO checkpoint archive. Do not run this on the Orange Pi. Keep your original `~/miniducktraining_classroom` directory untouched; use the separate GitHub handoff clone `~/MiniDuck_GitHub_Team_Handoff_Starter`. The opt-in flag only permits this separate self-contained clone path.
