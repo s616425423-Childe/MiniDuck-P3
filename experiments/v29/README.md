@@ -85,6 +85,7 @@ Then run a 2,048,000-new-sample pilot from the V28 forward checkpoint:
 python scripts/warmstart_ppo.py \
   --skill realservo \
   --samples 2048000 \
+  --seed 20261215 \
   --output outputs/3050ti_v29_realservo_pilot
 ```
 
