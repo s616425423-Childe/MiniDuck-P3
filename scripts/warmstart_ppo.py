@@ -18,6 +18,7 @@ SKILLS={
  'base':('experiments/v18/patch/training/classroom_environment.py','outputs/3050ti_v18_path_control/checkpoints/000012288000'),
  'left':('experiments/v22/patch/classroom_environment_left.py','outputs/3050ti_v22_left/checkpoints/000008192000'),
  'forward':('experiments/v28/patch/classroom_environment_forward.py','outputs/3050ti_v28_forward/checkpoints/000006144000'),
+ 'realservo':('experiments/v29/patch/classroom_environment_realservo.py','outputs/3050ti_v28_forward/checkpoints/000006144000'),
 }
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -49,6 +50,7 @@ def main():
  out.mkdir(parents=True)
  plan=dict(skill=args.skill,output=str(out),restored_from=str(cp),new_actor_samples_planned=args.samples,
            from_random_weights=False,optimizer_state_restored=False,simulator_state_restored=False,
+           actuator_dynamics_context=("v29_realservo" if args.skill=="realservo" else "legacy_contact_physics"),
            source_sha256=sha(src),ppo=ppo)
  (out/'run_config.json').write_text(json.dumps(plan,indent=2)+'\n')
  (out/'policy_contract.json').write_bytes((ROOT/'configs/policy_contract.json').read_bytes())
@@ -69,7 +71,12 @@ def main():
   progress['actual_new_actor_samples']=int(steps)
   (out/'progress.json').write_text(json.dumps(progress,indent=2)+'\n')
  try:
-  with contact_physics(env):
+  if args.skill == "realservo":
+   from classroom_environment import servo_dynamics
+   physics_context = servo_dynamics(env)
+  else:
+   physics_context = contact_physics(env)
+  with physics_context:
    train.train(environment=env,eval_env=eval_env,network_factory=fac,
       wrap_env_fn=wrap_consistent,randomization_fn=classroom_randomize,
       progress_fn=log,policy_params_fn=save,
