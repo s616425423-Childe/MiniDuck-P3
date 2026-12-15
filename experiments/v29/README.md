@@ -26,14 +26,20 @@ V29 intentionally does **not** change XML gains or force limits. Before training
 
 ## Prepare and run a small warm-start pilot
 
-Use the original training machine and its existing PPO checkpoint archive. Do not run this on the Orange Pi.
+Use the original training machine and its exported PPO checkpoint archive. Do not run this on the Orange Pi. Keep your original `~/miniducktraining_classroom` directory untouched; use the separate GitHub handoff clone `~/MiniDuck_GitHub_Team_Handoff_Starter`. The opt-in flag only permits this separate self-contained clone path.
 
 ```bash
-cd ~/miniducktraining_classroom
+cd ~/MiniDuck_GitHub_Team_Handoff_Starter
 git fetch origin
 git switch v29-realservo-sim2real
 git pull --ff-only
-python scripts/prepare_skill.py --skill realservo
+
+# If this clone does not yet contain the exported PPO weights, import them:
+python scripts/import_checkpoints.py \
+  --archive /mnt/e/ROSE5720/MiniDuck_Checkpoint_Handoff.tar.gz \
+  --project "$PWD"
+
+python scripts/prepare_skill.py --skill realservo --allow-noncanonical-root
 ```
 
 Inspect the selected source and active config before training:
