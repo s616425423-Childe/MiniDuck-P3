@@ -11,10 +11,14 @@ SKILLS={
 }
 def sha(b):return hashlib.sha256(b).hexdigest()
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--skill',required=True,choices=SKILLS);args=ap.parse_args()
- # Existing course src tools expect this path, warn early
- if ROOT != Path.home()/'miniducktraining_classroom':
-  raise SystemExit('For existing hard-coded classroom paths, clone into ~/miniducktraining_classroom first. Current '+str(ROOT))
+ ap=argparse.ArgumentParser()
+ ap.add_argument('--skill',required=True,choices=SKILLS)
+ ap.add_argument('--allow-noncanonical-root',action='store_true',
+                 help='Allow this self-contained handoff clone to live beside the original course project.')
+ args=ap.parse_args()
+ # The handoff repository resolves assets relative to its own root. Keep the
+ # canonical path as the safe default, but allow a separate clone so the
+ # original training directory is never overwritten.
  src,conf=SKILLS[args.skill]
  source=ROOT/src; config_source=ROOT/conf
  if not source.is_file() or not config_source.is_file():raise SystemExit('Missing versioned training patch')
