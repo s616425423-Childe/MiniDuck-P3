@@ -79,6 +79,14 @@ print("samples:", p["ppo"]["num_timesteps"])
 PY
 ```
 
+First run the no-training MJX preflight. It only resets the simulator and executes two zero-action steps:
+
+```bash
+python scripts/preflight_v29.py
+```
+
+Proceed only if it prints `V29_PREFLIGHT_OK` with a 75-D actor observation and 10-D action.
+
 Then run a 2,048,000-new-sample pilot from the V28 forward checkpoint:
 
 ```bash
