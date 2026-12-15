@@ -1,0 +1,135 @@
+{
+  "description": "V29 forward specialist warm-started from V28 with hardware-fit per-joint STS3215 response dynamics",
+  "ppo": {
+    "num_timesteps": 2048000,
+    "num_evals": 3,
+    "num_envs": 64,
+    "num_eval_envs": 4,
+    "num_resets_per_eval": 0,
+    "episode_length": 1000,
+    "action_repeat": 1,
+    "unroll_length": 40,
+    "batch_size": 128,
+    "num_minibatches": 4,
+    "num_updates_per_batch": 3,
+    "discounting": 0.99,
+    "learning_rate": 0.000011,
+    "learning_rate_schedule": "ADAPTIVE_KL",
+    "learning_rate_schedule_min_lr": 0.000001,
+    "learning_rate_schedule_max_lr": 0.000011,
+    "desired_kl": 0.0034,
+    "clipping_epsilon": 0.09,
+    "entropy_cost": 0.0035,
+    "max_grad_norm": 1,
+    "reward_scaling": 1,
+    "normalize_observations": true,
+    "deterministic_eval": true,
+    "seed": 20261215,
+    "log_training_metrics": true,
+    "training_metrics_steps": 102400
+  },
+  "network": {
+    "policy_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "policy_obs_key": "state",
+    "value_obs_key": "privileged_state",
+    "distribution_type": "tanh_normal",
+    "noise_std_type": "scalar",
+    "init_noise_std": 1,
+    "state_dependent_std": false,
+    "mean_clip_scale": null,
+    "use_distributional_critic": false
+  },
+  "warm_start_checkpoint": "outputs/3050ti_v28_forward/checkpoints/000006144000",
+  "simulator_harness_used_in_training": true,
+  "joint_action_contract_changed": false,
+  "instructor_evaluator_modified": false,
+  "evaluator_modified": false,
+  "experimental_objective": true,
+  "experimental_command_axis_probabilities": [
+    0.6,
+    0.14,
+    0.065,
+    0.065,
+    0.065,
+    0.065
+  ],
+  "experimental_reward_terms": "V28 reward terms preserved; V29 adds per-joint first-order servo target lag, load/friction-dependent response and per-joint command slew limits; removes unverified left-knee contact-resistance special case",
+  "experimental_lift_targets_m": {
+    "backward": 0.01,
+    "forward": 0.011,
+    "lateral": 0.012,
+    "turn": 0.013
+  },
+  "source_best_policy": "V22 selected 176/816, left expert preserved; pure-X skill gated only after safety checks",
+  "experimental_version": "V29_realservo_forward_pilot",
+  "candidate_selection": "geometry72,clock96,pressure120,response48,history336 including phase20; unchanged final 816 guard",
+  "model_integration": "V28 forward PPO checkpoint; same 75-D actor observation, 10-D action, joint order, home pose and deployment contract",
+  "experimental_backward_height_ema_target_m": 0.027,
+  "experimental_backward_height_soft_cap_m": 0.038,
+  "stage": "single_forward",
+  "phase_start_augmentation_training_only": [
+    0,
+    20
+  ],
+  "phase_start_20_probability": 0.5,
+  "startup_observation_augmentation_training_only": true,
+  "history_augmented_steps": 16,
+  "experimental_actuator_dynamics": {
+    "control_rate_hz": 50,
+    "physics_substep_hz": 500,
+    "measured_target_to_joint_cross_correlation_peak_ms": [
+      141,
+      241,
+      120,
+      261,
+      161,
+      141,
+      221,
+      161,
+      281,
+      181
+    ],
+    "effective_first_order_tau_s": [
+      0.071,
+      0.12,
+      0.06,
+      0.13,
+      0.08,
+      0.07,
+      0.11,
+      0.08,
+      0.14,
+      0.09
+    ],
+    "command_slew_limit_rad_s": [
+      1.7,
+      1.6,
+      2,
+      2.2,
+      2,
+      1.6,
+      1.4,
+      1.8,
+      1.9,
+      1.6
+    ],
+    "load_dependent_tau_scale_max": 1.2,
+    "friction_randomization_scale": [
+      0.85,
+      1.25
+    ],
+    "parameters_are_empirical_hypotheses_not_identified_servo_constants": true
+  },
+  "hardware_accepted": false,
+  "physical_parameters_identified": false,
+  "note": "Research pilot only. Does not authorize physical robot deployment. Verify the local training XML against the repository before training: current repository XML declares kp=13.37, kv=0, forcerange +/-3.23, while the 2026-12-15 report cites kp=17.8 and +/-3.35. V29 intentionally does not alter those XML actuator parameters."
+}
