@@ -62,6 +62,19 @@ python scripts/warmstart_ppo.py \
 This is a **weight warm start**, not an exact optimizer/RNG/simulator-state resume. It uses the existing V28 forward PPO checkpoint:
 `outputs/3050ti_v28_forward/checkpoints/000006144000`.
 
+## Evaluation with the matched servo model
+
+After the pilot saves a checkpoint, run the additional six-direction servo-lag diagnostic (two floor-friction cases per direction):
+
+```bash
+python -m training.official_headless.evaluate_realservo \
+  outputs/3050ti_v29_realservo_pilot/checkpoints/000002048000 \
+  --output outputs/3050ti_v29_realservo_pilot/evaluate_realservo.json \
+  --servo-lag-scale 1.0
+```
+
+Repeat with `--servo-lag-scale 0.8` and `1.2` to test a faster/slower response envelope. This diagnostic is not the full 816-case physical-condition suite and is not hardware certification. The original official evaluator remains unchanged.
+
 ## Acceptance before any robot test
 
 - Check `run_config.json`: `restored_from` must be the V28 forward checkpoint and `from_random_weights` must be `false`.
