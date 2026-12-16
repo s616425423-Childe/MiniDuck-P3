@@ -1,0 +1,137 @@
+{
+  "model": "round_37_lateraln340c50_pacep420c40_pitchraten3c50",
+  "sha256": "ca89e16f17a931e34c674562ca91fe3dba7bc37acf6087c894da4451c99168a4",
+  "total": {
+    "passed": 202,
+    "falls": 18,
+    "smooth": 816,
+    "count": 816
+  },
+  "suites": {
+    "clock96": {
+      "passed": 29,
+      "falls": 1,
+      "count": 96
+    },
+    "pressure120": {
+      "passed": 51,
+      "falls": 0,
+      "count": 120
+    },
+    "response48": {
+      "passed": 18,
+      "falls": 0,
+      "count": 48
+    },
+    "geometry72": {
+      "passed": 18,
+      "falls": 0,
+      "count": 72
+    },
+    "combined144": {
+      "passed": 36,
+      "falls": 0,
+      "count": 144
+    },
+    "history336": {
+      "passed": 50,
+      "falls": 17,
+      "count": 336
+    }
+  },
+  "directions": {
+    "backward": {
+      "passed": 3,
+      "falls": 10,
+      "smooth": 136,
+      "count": 136
+    },
+    "forward": {
+      "passed": 81,
+      "falls": 0,
+      "smooth": 136,
+      "count": 136
+    },
+    "left": {
+      "passed": 31,
+      "falls": 0,
+      "smooth": 136,
+      "count": 136
+    },
+    "right": {
+      "passed": 47,
+      "falls": 0,
+      "smooth": 136,
+      "count": 136
+    },
+    "yaw_left": {
+      "passed": 11,
+      "falls": 5,
+      "smooth": 136,
+      "count": 136
+    },
+    "yaw_right": {
+      "passed": 29,
+      "falls": 3,
+      "smooth": 136,
+      "count": 136
+    }
+  },
+  "branch_parity": {
+    "samples": 72,
+    "max_abs_error": 0.0,
+    "provider": "CPUExecutionProvider"
+  },
+  "hardware_tested": false,
+  "independent_holdout": false,
+  "two_meter_simulation": {
+    "phase_sweep_40": {
+      "cases": 40,
+      "reached": 40,
+      "falls": 0,
+      "mean_seconds_finished": 29.837,
+      "mean_peak_cross_cm": 4.9394,
+      "worst_cross_cm": 7.0074
+    },
+    "independent_48": {
+      "cases": 48,
+      "reached": 48,
+      "falls": 0,
+      "mean_seconds_finished": 35.1325,
+      "mean_peak_cross_cm": 6.9527,
+      "worst_cross_cm": 15.4804
+    },
+    "stress_42": {
+      "cases": 42,
+      "reached": 40,
+      "falls": 0,
+      "mean_seconds_finished": 31.113,
+      "mean_peak_cross_cm": 40.6009,
+      "worst_cross_cm": 238.3008
+    },
+    "transfer_60_0.1": {
+      "cases": 20,
+      "reached": 20,
+      "falls": 0,
+      "mean_seconds_finished": 29.867,
+      "mean_peak_cross_cm": 8.8788,
+      "worst_cross_cm": 17.2079
+    },
+    "transfer_60_0.25": {
+      "cases": 20,
+      "reached": 20,
+      "falls": 0,
+      "mean_seconds_finished": 30.252,
+      "mean_peak_cross_cm": 16.9321,
+      "worst_cross_cm": 39.0351
+    },
+    "transfer_60_1.0": {
+      "cases": 20,
+      "reached": 15,
+      "falls": 0,
+      "mean_seconds_finished": 31.0467,
+      "mean_peak_cross_cm": 87.9014,
+      "worst_cross_cm": 262.7683
+    }
+  }
+}
